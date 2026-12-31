@@ -1,4 +1,8 @@
-![MasterHead](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/81bb4b165684019.640b6038d133e.gif)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Ashan as a cartoon with glasses and a beard, waving from the Colombo waterfront by the Lotus Tower, with ones and zeros rising from the city" width="100%">
+</picture>
 
 A soul of 1s, 0s & infinite hues 🤓
 
