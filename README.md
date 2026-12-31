@@ -3,6 +3,7 @@
   <img src="./assets/banner-light.svg" alt="Ashan as a cartoon with glasses and a beard, waving from the Colombo waterfront by the Lotus Tower, with ones and zeros rising from the city" width="100%">
 </picture>
 
+<br>
   <p align="left">
 <a href="https://ashandimantha.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img src="./assets/link-portfolio-light.svg" alt="Portfolio" height="32"></picture></a>
 <a href="https://www.linkedin.com/in/ashandimanthalk/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" alt="LinkedIn" height="32"></picture></a>
